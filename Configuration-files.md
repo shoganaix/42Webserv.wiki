@@ -108,7 +108,7 @@ A route dedicated to file uploads. It is used to **define** where uploaded files
 Subject explicitly states: **“Uploading files from the clients to the server is authorized, and storage location is provided**”
 Without this directive, POST uploads should be rejected
 
-###location /cgi { ... }
+### location /cgi { ... }
 This is a route that allows CGI script execution. It maps a file extension to a CGI executable
 
 > `cgi .php /usr/bin/php-cgi;`
