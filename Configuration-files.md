@@ -51,11 +51,13 @@ In this projects we used a **_default.conf_** file to:
 ### server { ... }
 Represents **one server configuration**. It groups all settings related to: **ports**, **root directory**, **error pages** and **locations**...
 > `The project requires the server to listen on multiple ports, which implies supporting multiple server blocks.`
-#### listen 8080
+**listen 8080**
+
 Defines the port on which the server listens for incoming connections (8080)
 > `Our server must be able to listen to multiple ports according to the subject`
 
-#### root /var/www/html;
+**root /var/www/html**
+
 Defines the base directory for serving static files. It allows the server to correctly locate files on disk
 
     Example:
@@ -66,12 +68,14 @@ Defines the base directory for serving static files. It allows the server to cor
            var/www/html/images/logo.png
 
 
-#### client_max_body_size 1000000
+**client_max_body_size 1000000**
+
 Limits the maximum size of HTTP request bodies (mainly for POST and uploads). If the body exceeds this limit, the server must return 413 Payload Too Large.
 > `Subject requires to set the maximum allowed size for client request bodies`
 
 
-#### error_page 404 /404.html
+**error_page 404 /404.html**
+
 Defines a custom error page for a specific HTTP status code. It allows graceful error handling instead of generic error responses
 
      Example
@@ -83,17 +87,19 @@ Defines a custom error page for a specific HTTP status code. It allows graceful 
 ### location { ... }
 A location block defines rules for a specific URL path. Each location can **override **or extend **server-level settings**
 
-#### methods GET
+**methods GET**
+
 Restricts which HTTP methods are allowed for this route. It improves security and enforces correct API behavior.
 
 `> SO if only GET is allowed and the client sends POST, the server returns: 405 Method Not Allowed`
 
-#### index index.html
+**index index.html**
 Defines the default file to serve when the requested path is a directory
 
 > `GET / → /var/www/html/index.html`
 
-#### autoindex off
+**autoindex off**
+
 Controls directory listing behavior. It prevents exposing the filesystem structure unintentionally
 
 * on → list directory contents
