@@ -80,3 +80,43 @@ Defines a custom error page for a specific HTTP status code. It allows graceful 
             /var/www/html/404.html
 
 
+### location { ... }
+A location block defines rules for a specific URL path. Each location can **override **or extend **server-level settings**
+
+#### methods GET
+Restricts which HTTP methods are allowed for this route. It improves security and enforces correct API behavior.
+
+`> SO if only GET is allowed and the client sends POST, the server returns: 405 Method Not Allowed`
+
+#### index index.html
+Defines the default file to serve when the requested path is a directory
+
+> `GET / → /var/www/html/index.html`
+
+#### autoindex off
+Controls directory listing behavior. It prevents exposing the filesystem structure unintentionally
+
+* on → list directory contents
+
+* off → return an error if no index file exists
+
+### location /upload { ... }
+A route dedicated to file uploads. It is used to **define** where uploaded files are stored on disk
+
+`> upload_path /tmp/uploads;`
+
+Subject explicitly states: **“Uploading files from the clients to the server is authorized, and storage location is provided**”
+Without this directive, POST uploads should be rejected
+
+###location /cgi { ... }
+This is a route that allows CGI script execution. It maps a file extension to a CGI executable
+
+> `cgi .php /usr/bin/php-cgi;`
+
+    Example
+      .php → /usr/bin/php-cgi
+             1. When a .php file is requested, the server:
+             2. Forks a new process
+             3. Executes the CGI program
+             4. Sends the request data through stdin
+             5. Reads the response from stdout
