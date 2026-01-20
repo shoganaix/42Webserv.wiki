@@ -49,10 +49,10 @@ In this projects we used a **_default.conf_** file to:
       }
 
 ### server { ... }
-Represents **one server configuration**.It groups all settings related to: **ports**, **root directory**, **error pages **and **locations**...
+Represents **one server configuration**. It groups all settings related to: **ports**, **root directory**, **error pages** and **locations**...
 > `The project requires the server to listen on multiple ports, which implies supporting multiple server blocks.`
 #### listen 8080
-Defines the port on which the server listens for incoming connections(8080)
+Defines the port on which the server listens for incoming connections (8080)
 > `Our server must be able to listen to multiple ports according to the subject`
 
 #### root /var/www/html;
@@ -68,7 +68,7 @@ Defines the base directory for serving static files. It allows the server to cor
 
 #### client_max_body_size 1000000
 Limits the maximum size of HTTP request bodies (mainly for POST and uploads). If the body exceeds this limit, the server must return 413 Payload Too Large.
-> `“Subject requires to set the maximum allowed size for client request bodies`
+> `Subject requires to set the maximum allowed size for client request bodies`
 
 
 #### error_page 404 /404.html
