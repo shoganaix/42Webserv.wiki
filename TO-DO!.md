@@ -7,11 +7,13 @@
 - [X] Validates configuration and exposes it to other subsystems
 
 - [ ] Implements CGI execution using fork(), execve(), and pipes
-     * cgi_detector.(hpp/cpp) 
+     * *pathResolver.(hpp/cpp)*
+     * From **[Config, Location, uriPath]** ⮕ construct **resolvedPath** in FILE SYSTEM
+     * *cgi_detector.(hpp/cpp)*
      * To decide whether a request should be done using CGI and, if so, which interpreter
 
 - [ ] Builds CGI environment variables and working directory context
-     * cgi_executor.(hpp/cpp) + parsing output
+     *  *cgi_executor.(hpp/cpp)* + parsing output
 
      **Steps:**
 
@@ -26,5 +28,5 @@
 
       4. Parses CGI output
 - [ ] Integrate with poll loop: CGI SESSION
-     * cgi_session.(hpp/cpp) (integrable with poll / non blocking)
+     * *cgi_session.(hpp/cpp)* (integrable with poll / non blocking)
      * Can't wait for the CGI to block with `read()`, MUST treat  CGI pipes as additional function blocks within the same event loop.
