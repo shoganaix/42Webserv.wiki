@@ -11,7 +11,7 @@
 | 7 | `/unknown/path` | `/` (default) | `unknown/path` | ❌ No | `server.root/unknown/path` | No specific location match → falls back to `/` location. |
 
 
-## Regla general
+## Regla general [ESPAÑOL]
 
 **1.** Primero se elige **LOCATION**:
 
