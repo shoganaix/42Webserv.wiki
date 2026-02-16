@@ -27,10 +27,10 @@
 
      `/tours/summer.html → REST= "summer.html"`
 
-**3.** Se construys el **FILESYTEM**:
+**3.** Se construye el **FILESYTEM**:
 
      fsPath = join(loc.root, remainder)
 
-**4.** Se añade **index ** SOLO si la URI termina en /:
+**4.** Se añade **index** SOLO si la URI termina en /:
 
      si uriPath.endsWith('/'): fsPath = join(fsPath, loc.index)
