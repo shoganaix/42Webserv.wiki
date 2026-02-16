@@ -66,7 +66,7 @@ After normalizing, validating ensures **no invalid values**, logical **consisten
 ## Request Processing After Parsing [MATCHING + RESOLVING]
 Once configuration is parsed, two additional systems determine how requests are handled
 
-    Incoming HTTP Request
+   Incoming HTTP Request
 
             ↓
 
