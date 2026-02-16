@@ -11,26 +11,26 @@
 | 7 | `/unknown/path` | `/` (default) | `unknown/path` | ❌ No | `server.root/unknown/path` | No specific location match → falls back to `/` location. |
 
 
-## Regla general [ESPAÑOL]
+## General Rules
 
-**1.** Primero se elige **LOCATION**:
+**1.** First, select **LOCATION**:
+ * *loc = matchLocation(cfg, uriPath)*
 
-      _**loc = matchLocation(cfg, uriPath)**_
+**2.** Then compute **REST**:
+ * If loc.path == **"/"**
 
-**2.** Luego calculas **REST**:
+     **REST** = uriPath without the first '/'
 
-     `Si loc.path == "/": REST= uriPath sin el primer /`
+ * If loc.path == **"/tours"**
 
-     `Si loc.path == "/tours":`
+     **REST** = ""
 
-     `/tours → REST = ""`
+ * If loc.path == **"/tours/summer.html"**
 
-     `/tours/summer.html → REST= "summer.html"`
+     **REST** = "summer.html"
 
-**3.** Se construye el **FILESYTEM**:
+**3.** Build the **FILESYTEM** path:
+ * fsPath = join(loc.root, rest)
 
-     fsPath = join(loc.root, remainder)
-
-**4.** Se añade **index** SOLO si la URI termina en /:
-
-     si uriPath.endsWith('/'): fsPath = join(fsPath, loc.index)
+**4.** Append **index** ONLY if the URI ends with '/':
+ * If uriPath.endsWith('/'): fsPath = join(fsPath, loc.index)
