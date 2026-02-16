@@ -40,6 +40,18 @@ If the parser tries to read beyond the **token list** → throws "Unexpected end
 
 ## Server Block Parsing
 The parser reads **one or more** server blocks
+### 📍 Supported Location Directives
+
+| Directive | Description |
+|-----------|------------|
+| `autoindex` | Enable or disable automatic directory listing. |
+| `root` | Defines a root directory specific to this location. |
+| `index` | Defines a default index file for this location. |
+| `return` | Performs an HTTP redirection. |
+| `upload_path` | Specifies the directory where uploaded files are stored. |
+| `allow_methods` | Lists the allowed HTTP methods (e.g., GET, POST, DELETE). |
+| `cgi_path` + `cgi_ext` | Maps file extensions to their corresponding CGI interpreters. |
+
 
 If **cgi_path and cgi_ext counts differ** → Exception thrown ❌
 
@@ -111,6 +123,6 @@ After a location is selected, the server resolves the final filesystem path
 
 Example:
 
-|-----------**URI**-----------|----------- **RESULT**-----------|
-
-|-----------/tours/-------|----/root/tours/index.html---|
+| **URI** | **RESULT** |
+|---------|------------|
+| `/tours/` | `/root/tours/index.html` |
