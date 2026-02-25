@@ -1,4 +1,4 @@
-## Config file (NGINX-like) Requirements
+### Config file (NGINX-like) Requirements
 
 **MUST** be able to **define**:
 
@@ -14,3 +14,19 @@
 * index
 * uploads (allowed + saved)
 * CGI by extension (.php, .py...)
+
+### CGI
+
+Implementation with **fork() + execve() + pipes**:
+
+- The CGI **MUST** receive the complete request and arguments. 
+- If the request is chunked, the server **MUST** dechunk it before passing it to the CGI 
+(the CGI expects EOF as the end of the body)
+
+In the **CGI output**:
+
+- If there is no Content-Length, the end is marked as **EOF**
+
+- It **MUST** be executed in the correct directory for relative access
+
+- It **MUST** support **at least one CGI** (php-cgi or python, ...)
