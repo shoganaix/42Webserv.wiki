@@ -1,3 +1,6 @@
+# SUBJECT REQUIREMENTS
+For further information, review the [Subject.pdf](https://github.com/user-attachments/files/25547543/Subject.pdf)
+
 ## Config file (NGINX-like) Requirements
 
 **MUST** be able to **define**:
