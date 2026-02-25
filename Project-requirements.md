@@ -1,4 +1,4 @@
-### Config file (NGINX-like) Requirements
+## Config file (NGINX-like) Requirements
 
 **MUST** be able to **define**:
 
@@ -15,7 +15,7 @@
 * uploads (allowed + saved)
 * CGI by extension (.php, .py...)
 
-### CGI
+## CGI
 
 Implementation with **fork() + execve() + pipes**:
 
