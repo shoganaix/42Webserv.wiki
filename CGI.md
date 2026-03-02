@@ -6,7 +6,7 @@ CGI stands for *Common Gateway Interface*. It's a standard protocol that allows 
 
 - *With CGI*, it can **run scripts**, **process forms** and / or **generate dynamic content** [DYNAMIC]
 
-## Steps
+### Steps
 
 1. 🔹 Create a child process (fork)
 
@@ -18,7 +18,7 @@ CGI stands for *Common Gateway Interface*. It's a standard protocol that allows 
 
 5. 🔹 This becomes the HTTP body
 
-## Example
+### Example
 
 Request → **GET /cgi-bin/time.py**
 
@@ -44,7 +44,7 @@ Server returns: (**GET /cgi-bin/time.py**)
    </body>
    </html>
 ```
-# HTTP Methods [SUMMARY]
+## HTTP Methods [SUMMARY]
 
 This is a summary that explains how the HTTP methods **GET**, **POST**, and **DELETE** work in Webserv **with CGI**, what they do and what they return to the client
 
