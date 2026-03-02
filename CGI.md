@@ -2,9 +2,9 @@
 
 CGI stands for *Common Gateway Interface*. It's a standard protocol that allows a server to **run an external program and use its output as an HTTP response**
 
-- *Without CGI*, server can only read files, send them to the client
+- *Without CGI*, server can only read files, send them to the client [STATIC]
 
-- *With CGI*, it can **run scripts**, **process forms** and / or **generate dynamic content**
+- *With CGI*, it can **run scripts**, **process forms** and / or **generate dynamic content** [DYNAMIC]
 
 ## Steps
 
