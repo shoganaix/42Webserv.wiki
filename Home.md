@@ -1,4 +1,6 @@
-                                   ੈ*♡‧₊˚ Welcome to our **Web Server** Project Wiki! * ੈ♡‧₊˚
+```md
+                                  ੈ*♡‧₊˚ Welcome to our WEB SERVER Project Wiki! * ੈ♡‧₊˚
+```
 ***
 
 This wiki serves as the centralized knowledge base for our **Web Server project at 42**.  All relevant information related to the project will be documented and maintained here to ensure clarity, consistency, and effective collaboration throughout the development process   ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
