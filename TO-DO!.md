@@ -6,13 +6,13 @@
 
 - [X] Validates configuration and exposes it to other subsystems
 
-- [ ] Implements CGI execution using fork(), execve(), and pipes
+- [X] Implements CGI execution using fork(), execve(), and pipes
      * *pathResolver.(hpp/cpp)*
      * From **[Config, Location, uriPath]** ⮕ construct **resolvedPath** in FILE SYSTEM
      * *cgi_detector.(hpp/cpp)*
      * To decide whether a request should be done using CGI and, if so, which interpreter
 
-- [ ] Builds CGI environment variables and working directory context
+- [X] Builds CGI environment variables and working directory context
      *  *cgi_executor.(hpp/cpp)* + parsing output
 
      **Steps:**
@@ -27,12 +27,14 @@
          Parent: write req.body to stdin pipe and close(EOF), read stdout until EOF
 
       4. Parses CGI output
-- [ ] Integrate with poll loop: CGI SESSION
+- [X] Integrate with poll loop: CGI SESSION
      * *cgi_session.(hpp/cpp)* (integrable with poll / non blocking)
-     * Can't wait for the CGI to block with `read()`, MUST treat  CGI pipes as additional function blocks within the same event loop.
+     * Can't wait for the CGI to block with `read()`, MUST treat  CGI pipes as additional function blocks within the same event loop
 
+- [X] Custom error pages if specified, else default ones
 
+- [X] Closing cleanly main loop using signals 
 
-- error pages
-- signal para cerrar
-- upload de archivos: boton y carpeta
+- [X] No leaks
+
+- [X] File Upload: button on index.html + folder creation
