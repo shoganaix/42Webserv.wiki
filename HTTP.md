@@ -24,7 +24,7 @@ Content-Type: text/html
 <html>...</html>
 ```
 
-### Structure
+### Key Concepts
 - Stateless protocol (each request is independent)
 - Text-based (easy to debug)
 - Extensible via headers
