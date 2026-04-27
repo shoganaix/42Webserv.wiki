@@ -30,3 +30,9 @@
 - [ ] Integrate with poll loop: CGI SESSION
      * *cgi_session.(hpp/cpp)* (integrable with poll / non blocking)
      * Can't wait for the CGI to block with `read()`, MUST treat  CGI pipes as additional function blocks within the same event loop.
+
+
+
+- error pages
+- signal para cerrar
+- upload de archivos: boton y carpeta
