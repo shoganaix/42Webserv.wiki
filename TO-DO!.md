@@ -31,6 +31,8 @@
      * *cgi_session.(hpp/cpp)* (integrable with poll / non blocking)
      * Can't wait for the CGI to block with `read()`, MUST treat  CGI pipes as additional function blocks within the same event loop
 
+## General [ALL]
+
 - [X] Custom error pages if specified, else default ones
 
 - [X] Closing cleanly main loop using signals 
