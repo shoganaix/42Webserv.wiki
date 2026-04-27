@@ -31,12 +31,50 @@
      * *cgi_session.(hpp/cpp)* (integrable with poll / non blocking)
      * Can't wait for the CGI to block with `read()`, MUST treat  CGI pipes as additional function blocks within the same event loop
 
+## Networking & Event Loop Engineer
+
+ - [X] TCP socket creation (socket, bind, listen)
+
+ - [X] Accept multiple client connections
+
+ - [X] Non-blocking sockets (fcntl)
+
+ - [X] epoll-based event loop
+
+ - [X] Incoming connections
+
+ - [X] Read events (requests)
+
+ - [X] Write events (responses)
+
+ - [X] CGI pipes integration
+
+ - [X] Single-threaded, event-driven architecture
+
+## HTTP & Response Handling Engineer [LORE]
+
+ - [X] HTTP request parsing (method, path, headers, body)
+
+ - [X] HTTP response building (status line, headers, body)
+
+ - [X] GET method (file serving + autoindex)
+
+ - [X] POST method (file uploads + multipart parsing)
+
+ - [X] DELETE method (file removal)
+
+ - [X] MIME type detection
+
+ - [X] Custom error pages + fallback
+
+ - [X] Redirections (301/302)
+
 ## General [ALL]
 
 - [X] Custom error pages if specified, else default ones
 
-- [X] Closing cleanly main loop using signals 
+- [X] Clean shutdown with signals
 
-- [X] No leaks
+- [X] No memory leaks
 
-- [X] File Upload: button on index.html + folder creation
+- [X] File upload support (HTML + backend)
