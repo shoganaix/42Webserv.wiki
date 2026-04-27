@@ -1,5 +1,4 @@
-## Configuration & CGI Engineer [MARIA]
-
+## Configuration & CGI Engineer [MARIA + MAYRA]
 - [X] Parses NGINX-like configuration files
 
 - [X] Supports server blocks, location blocks, methods, roots, indexes, uploads, autoindex, redirections, and error pages
@@ -31,7 +30,7 @@
      * *cgi_session.(hpp/cpp)* (integrable with poll / non blocking)
      * Can't wait for the CGI to block with `read()`, MUST treat  CGI pipes as additional function blocks within the same event loop
 
-## Networking & Event Loop Engineer
+## Networking & Event Loop Engineer [ANGELA + MAYRA]
 
  - [X] TCP socket creation (socket, bind, listen)
 
@@ -51,7 +50,7 @@
 
  - [X] Single-threaded, event-driven architecture
 
-## HTTP & Response Handling Engineer [LORE]
+## HTTP & Response Handling Engineer [LORE + MAYRA]
 
  - [X] HTTP request parsing (method, path, headers, body)
 
